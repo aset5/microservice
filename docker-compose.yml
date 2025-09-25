@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  userdb:
+    image: postgres:16
+    container_name: user-db
+    ports:
+      - "2345:5432"
+    environment:
+      POSTGRES_DB: users
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: qweqwe
+
+  taskdb:
+    image: postgres:16
+    container_name: task-db
+    ports:
+      - "2346:5432"
+    environment:
+      POSTGRES_DB: tasks
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: qwerty
